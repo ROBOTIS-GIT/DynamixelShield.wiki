@@ -1,6 +1,6 @@
 # Arduino Pin Map
 
-<img src="https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/d2e1e3b4076bc111afaf5ac5aa153180a6d618d1/wiki-images/DynamixelShield/Dynamixel_Shield_Pinmap.jpg" width="500">
+<img src="https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/master/wiki-images/DynamixelShield/Dynamixel_Shield_Pinmap.jpg" width="500">
 
 |Pin|Description|note|
 |:-:|:-:|:-:|
