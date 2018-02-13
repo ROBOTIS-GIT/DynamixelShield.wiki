@@ -2,7 +2,8 @@
 
 - Power : Max. 24V 10A
 - Support DXL : All Dynamixels except DXL PRO
-- Arduino UNO compatible
+- Support Arduino : All official Arduino UNO Pin compatible boards
+  - Tested on OpenCR, UNO R3, MEGA2560, Leonardo, M0, DUE.
 
 |Components|Quantity|Details|Usage|
 |:-:|:-:|:-:|:-:|
