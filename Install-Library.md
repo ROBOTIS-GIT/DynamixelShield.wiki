@@ -9,3 +9,5 @@ Each way is described in detail in the [Arduino Official Guide](https://www.ardu
 
 When you use the library manager, you can search as follows.
 > DynamixelShield
+
+<img src="https://raw.githubusercontent.com/ROBOTIS-GIT/ROBOTIS-Documents/09718ed7c1b2fd7d364978db92a39c65a58d671f/wiki-images/DynamixelShield/search_in_library_manager.png" width="700">
